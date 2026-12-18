@@ -1,0 +1,12 @@
+{
+  "name": "flosum",
+  "displayName": "Flosum Skills",
+  "version": "0.1.0",
+  "description": "Skills for working with Flosum DevOps through the Flosum MCP server: release notes and validation or deployment log links.",
+  "author": {
+    "name": "ildiavolorosso",
+    "url": "https://github.com/ildiavolorosso"
+  },
+  "repository": "https://github.com/ildiavolorosso/flosum-skills",
+  "keywords": ["flosum", "salesforce", "devops", "release-notes", "deployment-logs"]
+}
