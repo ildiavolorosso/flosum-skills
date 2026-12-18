@@ -5,6 +5,7 @@ These skills give AI assistants repeatable workflows for working with Flosum Dev
 The skills in this repository follow the open [Agent Skills format](https://agentskills.io/home) and are compatible with any CLI or web interface that supports it. Running the workflows requires a connection to the Flosum DevOps MCP server.
 
 - [Generate release notes](skills/generate-release-notes/SKILL.md) summarizes changes in a Salesforce deployment or branch using deployment history, work items, commits, and metadata changes.
+- [Retrieve deployment logs](skills/retrieve-deployment-logs/SKILL.md) builds the direct link to the logs of a validation or deployment, which are available at a URL but not in the Flosum UI.
 - [Skills directory](skills/) contains the installable skills.
 - [Skill template](templates/) provides a starting point for writing a skill.
 
