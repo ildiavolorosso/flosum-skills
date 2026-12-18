@@ -35,6 +35,19 @@ The workflow builds the ZIP archives from `skills/`, tags the selected commit, c
 
 Get the full MCP server URL for your Flosum environment, including any required path. If your environment uses a pre-registered OAuth client, configure a Connected App in Flosum **Global Settings** for the authorization code flow and allow refresh tokens. Register the redirect URL for your client using the instructions below.
 
+## Install as a plugin
+
+This repository is also a Claude plugin marketplace. The plugin `flosum` contains every skill under `skills/`, so new skills ship with it automatically.
+
+- **claude.ai and Claude Code on the web**: add `ildiavolorosso/flosum-skills` as a plugin marketplace in your Claude settings, then install the `flosum` plugin. Its skills then load in every session, including project threads.
+- **Claude Code CLI**:
+
+  ```bash
+  /plugin install flosum --marketplace ildiavolorosso/flosum-skills
+  ```
+
+Skills from the plugin are named with the plugin prefix, for example `/flosum:retrieve-deployment-logs`. Bump `version` in `.claude-plugin/plugin.json` when you release changes.
+
 ## Codex CLI
 
 1. If you are registering a fixed redirect URL, add these top-level settings to `~/.codex/config.toml` and register `http://127.0.0.1:43123/callback` in the Flosum Connected App. You can use a different free port if you update both settings and the Connected App.

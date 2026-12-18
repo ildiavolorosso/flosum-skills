@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "flosum-skills",
+  "description": "Flosum DevOps skills for Claude",
+  "owner": {
+    "name": "ildiavolorosso",
+    "url": "https://github.com/ildiavolorosso"
+  },
+  "plugins": [
+    {
+      "name": "flosum",
+      "source": "./",
+      "displayName": "Flosum Skills",
+      "description": "Skills for working with Flosum DevOps through the Flosum MCP server: release notes and validation or deployment log links.",
+      "category": "productivity",
+      "keywords": ["flosum", "salesforce", "devops"]
+    }
+  ]
+}
