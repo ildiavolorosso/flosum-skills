@@ -16,10 +16,9 @@ Use this skill in the following situations:
 
 Do not use this skill to explain why a deployment failed or to summarize its results. Use the deployment and activity tools directly for that, then offer the log link from this skill as a follow-up.
 
-## Defaults
+## Log URL
 
-- Topology: `569`. Assume all DevOps commands run in topology 569 unless the user names another topology.
-- Log URL pattern: `https://devops-us.flosum.app/branches/{branchnumber}/activities/{activitynumber}/logs`
+`https://devops-us.flosum.app/branches/{branchnumber}/activities/{activitynumber}/logs`
 
 ## Tools
 
@@ -43,13 +42,12 @@ If multiple MCP servers expose tools with identical names, identify the appropri
 ## Workflow
 
 1. Identify the validation or deployment the user means. Collect any of: branch name or id, activity or job id, deployment type (validate or deploy), target organization, and date.
-2. Use topology `569` unless the user specifies another topology.
-3. Resolve the ids:
+2. Resolve the ids:
    - If the user gives an activity id, call `get_activity` to confirm it is a Validate, Deploy, Quick Deploy, or Rollback activity and to read its source branch id.
    - If the user gives a branch, call `list_branches` to get its id if needed, then `list_deployments` with that branch id. Filter by `deploymentTypes` when the user said validation or deployment. Use the most recent match unless the user named a specific run.
    - If the user gives only a time range or status, call `list_activities` with `types` set to `Validate` and/or `Deploy` and the matching filters.
-4. If more than one run matches and the user did not say which, list the candidates (type, status, target organization, completion time) and ask which one, or give a link for each.
-5. Build the link by substituting the branch id and activity id into the URL pattern.
+3. If more than one run matches and the user did not say which, list the candidates (type, status, target organization, completion time) and ask which one, or give a link for each.
+4. Build the link by substituting the branch id and activity id into the URL pattern.
 
 ## Output requirements
 
